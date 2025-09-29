@@ -1,0 +1,207 @@
+{
+  "nav": {
+    "home": "Home",
+    "calendar": "Calendar",
+    "reservations": "My Reservations",
+    "profile": "Profile",
+    "reglement": "Regulations",
+    "login": "Login",
+    "logout": "Logout",
+    "signup": "Sign Up"
+  },
+  "home": {
+    "title": "Gym Reservations",
+    "welcome": "Welcome to the Company Gym",
+    "subtitle": "Reserve your favorite machines and stay fit together",
+    "features": {
+      "easy_booking": {
+        "title": "Easy Booking",
+        "description": "Reserve your favorite machines with just a few clicks. No more paper sheets!"
+      },
+      "flexible_scheduling": {
+        "title": "Flexible Scheduling",
+        "description": "Choose from morning, midday, or evening slots that fit your schedule."
+      },
+      "waitlist": {
+        "title": "Waitlist System",
+        "description": "Get notified when your preferred time slot becomes available."
+      }
+    },
+    "cta": {
+      "get_started": "Get Started",
+      "view_slots": "View Available Slots"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Sign in to your account",
+      "subtitle": "Use your company credentials to access the gym reservation system",
+      "username": "Username",
+      "password": "Password",
+      "button": "Sign In",
+      "no_account": "Don't have an account?",
+      "signup_link": "Sign up here"
+    },
+    "register": {
+      "title": "Create your account",
+      "subtitle": "Join the company gym reservation system",
+      "username": "Username",
+      "email": "Email",
+      "first_name": "First Name",
+      "last_name": "Last Name",
+      "password": "Password",
+      "confirm_password": "Confirm Password",
+      "button": "Sign Up",
+      "has_account": "Already have an account?",
+      "login_link": "Sign in here"
+    }
+  },
+  "calendar": {
+    "title": "Reservation Calendar",
+    "views": {
+      "month": "Month",
+      "week": "Week",
+      "day": "Day"
+    },
+    "navigation": {
+      "previous": "Previous",
+      "next": "Next",
+      "today": "Today"
+    },
+    "legend": {
+      "available": "Available",
+      "booked_others": "Booked by Others",
+      "your_reservation": "Your Reservation",
+      "your_booking": "You have another booking"
+    },
+    "booking": {
+      "title": "Book a Slot",
+      "date": "Date",
+      "time_slot": "Time Slot (45 minutes)",
+      "machine": "Machine",
+      "machine_pre_selected": "Machine pre-selected from calendar",
+      "choose_machine": "Choose a machine...",
+      "confirm": "Confirm Booking",
+      "cancel": "Cancel"
+    }
+  },
+  "reservations": {
+    "title": "My Reservations",
+    "no_reservations": "No reservations found",
+    "loading": "Loading your reservations...",
+    "columns": {
+      "date": "Date",
+      "time": "Time",
+      "machine": "Machine",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "actions": {
+      "cancel": "Cancel",
+      "view": "View"
+    }
+  },
+  "profile": {
+    "title": "Profile",
+    "member_since": "Member since",
+    "statistics": {
+      "total_sessions": "Total Sessions",
+      "this_month": "This Month",
+      "upcoming": "Upcoming",
+      "recent": "Recent (30 days)"
+    },
+    "machine_usage": {
+      "title": "Machine Usage",
+      "no_data": "No machine usage data available"
+    },
+    "time_preferences": {
+      "title": "Time Slot Preferences",
+      "no_data": "No time slot data available"
+    },
+    "insights": {
+      "title": "Your Fitness Insights",
+      "favorite_machine": "Favorite Machine",
+      "preferred_time": "Preferred Time",
+      "get_started": "Get Started!",
+      "get_started_text": "You haven't made any reservations yet. Book your first session to start your fitness journey!"
+    }
+  },
+  "time_slots": {
+    "morning": "Morning",
+    "midday": "Midday",
+    "evening": "Evening",
+    "morning_1": "Morning (7:00-7:45)",
+    "morning_2": "Morning (7:45-8:30)",
+    "morning_3": "Morning (8:30-9:15)",
+    "midday_1": "Midday (11:30-12:15)",
+    "midday_2": "Midday (12:15-13:00)",
+    "midday_3": "Midday (13:00-13:45)",
+    "midday_4": "Midday (13:45-14:30)",
+    "evening_1": "Evening (17:00-17:45)",
+    "evening_2": "Evening (17:45-18:30)",
+    "evening_3": "Evening (18:30-19:15)"
+  },
+  "machines": {
+    "bicycle": "Bicycle",
+    "elliptical": "Elliptical",
+    "rowing": "Rowing Machine",
+    "treadmill": "Treadmill"
+  },
+  "reglement": {
+    "title": "INTERNAL REGULATIONS",
+    "subtitle": "Operating, hygiene and safety rules",
+    "intro": "These regulations aim to define the operating, hygiene and safety rules applicable in the gym. Every user undertakes to respect them.",
+    "section1": {
+      "title": "Dress code and hygiene",
+      "rule1": "Clean and appropriate sportswear is mandatory.",
+      "rule2": "Shoes used in the gym must be reserved for indoor use only.",
+      "rule3": "Personal towel use is mandatory on each machine or mat.",
+      "rule4": "Users must leave the premises clean"
+    },
+    "section2": {
+      "title": "Equipment use",
+      "rule1": "Each user must use equipment with care and according to its intended purpose.",
+      "rule2": "Weights and accessories must be put away after each use.",
+      "rule3": "Use of chalk or similar substances is prohibited.",
+      "rule4": "Any malfunction or incident must be reported immediately to the Nancy Logistics Service."
+    },
+    "section3": {
+      "title": "Behavior",
+      "rule1": "Use of prohibited substances (alcohol, drugs, doping) is strictly prohibited.",
+      "rule2": "Mobile phone use is tolerated only discretely (headphones/earphones) and without disturbing others."
+    },
+    "section4": {
+      "title": "Safety",
+      "rule1": "Each user must ensure their own safety and that of others when using equipment.",
+      "rule2": "In case of accident, it is imperative to immediately notify the security post.",
+      "rule3": "Evacuation instructions in case of fire or emergency must be strictly followed."
+    },
+    "section5": {
+      "title": "Opening hours",
+      "content": "The gym is open Monday to Friday from 7:00 to 9:15, 11:30 to 14:30, 17:00-19:15. Reservations are made in 45-minute slots."
+    },
+    "section6": {
+      "title": "Sanctions",
+      "intro": "Non-compliance with these regulations may result in:",
+      "sanction1": "A warning.",
+      "sanction2": "Temporary access suspension."
+    },
+    "footer": "Thank you for respecting these rules for everyone's well-being."
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "today": "Today",
+    "language": "Language"
+  }
+}

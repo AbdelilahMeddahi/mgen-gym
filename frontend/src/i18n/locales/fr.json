@@ -1,0 +1,207 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "calendar": "Planning",
+    "reservations": "Mes Réservations",
+    "profile": "Profil",
+    "reglement": "Règlement",
+    "login": "Connexion",
+    "logout": "Déconnexion",
+    "signup": "S'inscrire"
+  },
+  "home": {
+    "title": "Réservations de Salle de Sport",
+    "welcome": "Bienvenue à la Salle de Sport de l'Entreprise",
+    "subtitle": "Réservez vos machines préférées et restez en forme ensemble",
+    "features": {
+      "easy_booking": {
+        "title": "Réservation Facile",
+        "description": "Réservez vos machines préférées en quelques clics. Fini les feuilles de papier !"
+      },
+      "flexible_scheduling": {
+        "title": "Planning Flexible",
+        "description": "Choisissez parmi les créneaux matin, midi ou soir qui correspondent à votre emploi du temps."
+      },
+      "waitlist": {
+        "title": "Liste d'Attente",
+        "description": "Soyez notifié quand votre créneau préféré devient disponible."
+      }
+    },
+    "cta": {
+      "get_started": "Commencer",
+      "view_slots": "Voir les Créneaux Disponibles"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Connectez-vous à votre compte",
+      "subtitle": "Utilisez vos identifiants d'entreprise pour accéder au système de réservation",
+      "username": "Nom d'utilisateur",
+      "password": "Mot de passe",
+      "button": "Se connecter",
+      "no_account": "Pas de compte ?",
+      "signup_link": "S'inscrire ici"
+    },
+    "register": {
+      "title": "Créez votre compte",
+      "subtitle": "Rejoignez le système de réservation de salle de sport de l'entreprise",
+      "username": "Nom d'utilisateur",
+      "email": "Email",
+      "first_name": "Prénom",
+      "last_name": "Nom",
+      "password": "Mot de passe",
+      "confirm_password": "Confirmer le mot de passe",
+      "button": "S'inscrire",
+      "has_account": "Déjà un compte ?",
+      "login_link": "Se connecter ici"
+    }
+  },
+  "calendar": {
+    "title": "Planning des Réservations",
+    "views": {
+      "month": "Mois",
+      "week": "Semaine",
+      "day": "Jour"
+    },
+    "navigation": {
+      "previous": "Précédent",
+      "next": "Suivant",
+      "today": "Aujourd'hui"
+    },
+    "legend": {
+      "available": "Disponible",
+      "booked_others": "Réservé par d'autres",
+      "your_reservation": "Votre Réservation",
+      "your_booking": "Vous avez une autre réservation"
+    },
+    "booking": {
+      "title": "Réserver un Créneau",
+      "date": "Date",
+      "time_slot": "Créneau Horaire (45 minutes)",
+      "machine": "Machine",
+      "machine_pre_selected": "Machine présélectionnée depuis le planning",
+      "choose_machine": "Choisir une machine...",
+      "confirm": "Confirmer la Réservation",
+      "cancel": "Annuler"
+    }
+  },
+  "reservations": {
+    "title": "Mes Réservations",
+    "no_reservations": "Aucune réservation trouvée",
+    "loading": "Chargement de vos réservations...",
+    "columns": {
+      "date": "Date",
+      "time": "Heure",
+      "machine": "Machine",
+      "status": "Statut",
+      "actions": "Actions"
+    },
+    "actions": {
+      "cancel": "Annuler",
+      "view": "Voir"
+    }
+  },
+  "profile": {
+    "title": "Profil",
+    "member_since": "Membre depuis",
+    "statistics": {
+      "total_sessions": "Sessions Totales",
+      "this_month": "Ce Mois",
+      "upcoming": "À Venir",
+      "recent": "Récent (30 jours)"
+    },
+    "machine_usage": {
+      "title": "Utilisation des Machines",
+      "no_data": "Aucune donnée d'utilisation de machine disponible"
+    },
+    "time_preferences": {
+      "title": "Préférences de Créneaux",
+      "no_data": "Aucune donnée de créneaux disponible"
+    },
+    "insights": {
+      "title": "Vos Insights Fitness",
+      "favorite_machine": "Machine Préférée",
+      "preferred_time": "Heure Préférée",
+      "get_started": "Commencez !",
+      "get_started_text": "Vous n'avez pas encore fait de réservation. Réservez votre première session pour commencer votre parcours fitness !"
+    }
+  },
+  "time_slots": {
+    "morning": "Matin",
+    "midday": "Midi",
+    "evening": "Soir",
+    "morning_1": "Matin (7h00-7h45)",
+    "morning_2": "Matin (7h45-8h30)",
+    "morning_3": "Matin (8h30-9h15)",
+    "midday_1": "Midi (11h30-12h15)",
+    "midday_2": "Midi (12h15-13h00)",
+    "midday_3": "Midi (13h00-13h45)",
+    "midday_4": "Midi (13h45-14h30)",
+    "evening_1": "Soir (17h00-17h45)",
+    "evening_2": "Soir (17h45-18h30)",
+    "evening_3": "Soir (18h30-19h15)"
+  },
+  "machines": {
+    "bicycle": "Vélo",
+    "elliptical": "Elliptique",
+    "rowing": "Rameur",
+    "treadmill": "Tapis de Course"
+  },
+  "reglement": {
+    "title": "RÈGLEMENT INTÉRIEUR",
+    "subtitle": "Règles de fonctionnement, d'hygiène et de sécurité",
+    "intro": "Le présent règlement a pour objectif de définir les règles de fonctionnement, d'hygiène et de sécurité applicables dans la salle de sport. Tout usager s'engage à le respecter.",
+    "section1": {
+      "title": "Tenue et hygiène",
+      "rule1": "Une tenue de sport propre et adaptée est obligatoire.",
+      "rule2": "Les chaussures utilisées dans la salle doivent être réservées à un usage intérieur.",
+      "rule3": "L'usage d'une serviette personnelle est obligatoire sur chaque appareil ou tapis.",
+      "rule4": "Les usagers doivent laisser les lieux propres"
+    },
+    "section2": {
+      "title": "Utilisation du matériel",
+      "rule1": "Chaque usager doit utiliser le matériel avec soin et selon sa destination.",
+      "rule2": "Les poids et accessoires doivent être rangés après chaque utilisation.",
+      "rule3": "L'usage de magnésie ou de substances similaires est interdit.",
+      "rule4": "Tout dysfonctionnement ou incident doit être signalé immédiatement au service Logistique de Nancy."
+    },
+    "section3": {
+      "title": "Comportement",
+      "rule1": "L'utilisation de substances interdites (alcool, drogues, dopants) est strictement prohibée.",
+      "rule2": "L'usage du téléphone portable est toléré uniquement de manière discrète (écouteurs/casques) et sans gêner les autres."
+    },
+    "section4": {
+      "title": "Sécurité",
+      "rule1": "Chaque usager doit veiller à sa sécurité et à celle d'autrui lors de l'utilisation des équipements.",
+      "rule2": "En cas d'accident, il est impératif de prévenir immédiatement le poste de gardiennage.",
+      "rule3": "Les consignes d'évacuation en cas d'incendie ou d'urgence doivent être respectées scrupuleusement."
+    },
+    "section5": {
+      "title": "Horaires",
+      "content": "La salle est ouverte du Lundi au Vendredi de 07h à 09h15, 11h30 à 14h30, 17h00-19h15. La réservation se fait par créneau de 45 minutes."
+    },
+    "section6": {
+      "title": "Sanctions",
+      "intro": "Le non-respect du présent règlement pourra entraîner :",
+      "sanction1": "Un rappel à l'ordre.",
+      "sanction2": "Une suspension temporaire d'accès."
+    },
+    "footer": "Merci de respecter ces règles pour le bien-être de tous."
+  },
+  "common": {
+    "loading": "Chargement...",
+    "error": "Erreur",
+    "success": "Succès",
+    "cancel": "Annuler",
+    "confirm": "Confirmer",
+    "save": "Sauvegarder",
+    "edit": "Modifier",
+    "delete": "Supprimer",
+    "close": "Fermer",
+    "back": "Retour",
+    "next": "Suivant",
+    "previous": "Précédent",
+    "today": "Aujourd'hui",
+    "language": "Langue"
+  }
+}
